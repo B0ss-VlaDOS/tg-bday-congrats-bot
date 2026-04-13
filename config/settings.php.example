@@ -1,0 +1,22 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'db' => [
+        'host' => 'localhost',
+        'port' => 3306,
+        'database' => 'CHANGE_ME',
+        'username' => 'CHANGE_ME',
+        'password' => 'CHANGE_ME',
+        'charset' => 'utf8mb4',
+    ],
+    'bot' => [
+        'token' => 'CHANGE_ME',
+        'webhook_secret' => 'CHANGE_ME_RANDOM_SECRET',
+    ],
+    'app' => [
+        'timezone' => 'Europe/Moscow',
+        'log_file' => __DIR__ . '/../storage/logs/app.log',
+    ],
+];
